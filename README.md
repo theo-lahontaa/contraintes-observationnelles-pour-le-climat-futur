@@ -9,7 +9,7 @@ Ce projet a pour objectif de réduire l’incertitude sur les projections future
 
 ## Données
 
-- 21 modèles climatiques CMIP6 (simulations de 1850 à 2099)
+- 25 modèles climatiques CMIP6 (simulations de 1850 à 2099)
 - 1 série temporelle d’observations (1850–2021), avec incertitudes
 - Anomalies de température globale annuelle (référence : période préindustrielle 1850–1900)
 
